@@ -7,17 +7,25 @@
 }
 
 body {
+    display: flex;
     background-image: url(../img/fondologin.webp);
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
     background-attachment: fixed;
 }
-
-h1 {
+.card {
+    width: 100%;
+    padding: 10px 20px;
     display: flex;
-    justify-content: center;
-    margin: 30px;
+    flex-direction:column;
+    backdrop-filter: blur(20px);
+    margin-top: auto; 
+}
+.card h1 {
+    text-align: center;
+    margin: 100px;
+    font-size: 2em;
 }
 
 .contenedor__todo {
