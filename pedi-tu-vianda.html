@@ -7,15 +7,54 @@
     <meta name="description" content="Club Estrella de Mar ofrece actividades deportivas para niños entre 2 a 16 años">
     <link rel="icon" type="image/png" href="img/estrella.png">
     <link rel="stylesheet" href="fontawesome/fontawesome-free-6.6.0-web/fontawesome-free-6.6.0-web/css/all.css">
+    <link rel="stylesheet" href="css/pedi-tu-comida.css">
     <link rel="stylesheet" href="css/style.css">
     <title>Estrella de Mar</title>
 </head>
 <body>
     <div id="nav"></div>
-    <div id="header"></div>
+    <main>
+        <div class="card">
+            <div class="card1">
+                <h1>Club Estrella de Mar</h1>
+            </div>
+            <div class="card2">
+                <section class="filtros">
+                    <label for="categoria">Filtrar por categoría:</label>
+                    <select id="categoria">
+                      <option value="todos">Todos</option>
+                      <option value="ensaladas">Ensaladas</option>
+                      <!-- <option value="tortas">Tortas</option> -->
+                      <option value="postres">Postres</option>
+                      <option value="bebidas">Bebidas</option>
+                      <option value="infusiones">Infusiones</option>
+                    </select>
+                    <label for="orden">Ordenar por:</label>
+                    <select id="orden">
+                      <option value="asc">Precio: Menor a Mayor</option>
+                      <option value="desc">Precio: Mayor a Menor</option>
+                    </select>
+                  </section>
+                  <section id="productos" class="grid-container"></section>
+        
+                  <section id="carrito">
+                    <h2>Carrito de Compras</h2>
+                    <ul id="carrito-lista"></ul>
+                    <p id="total">Total: $0.00</p>
+                    <button id="finalizar-compra">Finalizar Compra</button>
+                  </section>
+
+            </div>
+        </div>
+
+    
+
+      </main>
     
     <div id="footer"></div>
     <script src="js/main.js"></script>
     <script src="js/dark.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/productos.js"></script>
 </body>
 </html>

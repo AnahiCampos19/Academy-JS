@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <!-- <meta name="robots" content="noindex, nofollow"> -->
+    <meta name="Author" content="Ana Campos, Club Estrella">
+    <meta name="keywords" content="vacaciones, club, colonia, verano, actividades, descanso,niños">
+    <meta property="og:title" content="Título de la página"><!--estos property debo completarlos-->
+    <meta property="og:description" content="Descripción de la página para redes sociales">
+    <meta property="og:image" content="URL de la imagen que deseas mostrar">
+    <meta property="og:url" content="URL de la página">
+    <meta name="description" content="Club Estrella de Mar ofrece actividades deportivas para niños entre 2 a 16 años">
+    <link rel="icon" type="image/png" href="img/estrella.png">
+    <link rel="stylesheet" href="fontawesome/fontawesome-free-6.6.0-web/fontawesome-free-6.6.0-web/css/all.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href=" ">
+    <title>Estrella de Mar</title>
+</head>
+<body>
+    <main>
+        <section class="hero">
+            <h1>Estrella de Mar</h1>
+            <p>¡Un verano lleno de deporte, aventura y amigos!</p>
+        </section>
+
+        <section class="reservation">
+            <h2>Reserva tu lugar</h2>
+
+            <form id="reservation-form">
+                <div class="form-group">
+                    <label for="module">Selecciona un módulo:</label>
+                    <select id="module" name="module" required>
+                        <option value="">-- Elige un módulo --</option>
+                        <option value="manana">Turno Mañana (4 a 10 años)</option>
+                        <option value="tarde">Turno Tarde (4 a 10 años)</option>
+                        <option value="completo">Turno Completo (5 a 12 años)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="name">Nombre del participante:</label>
+                    <input type="text" id="name" name="name" placeholder="Nombre completo" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Correo electrónico:</label>
+                    <input type="email" id="email" name="email" placeholder="example@mail.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Teléfono de contacto:</label>
+                    <input type="tel" id="phone" name="phone" placeholder="1234-5678" required>
+                </div>
+
+                <div class="form-group">
+                    <button type="button" id="pay-button">Pagar con Mercado Pago</button>
+                </div>
+            </form>
+        </section>
+    </main>
+</body>
+</html>

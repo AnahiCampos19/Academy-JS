@@ -90,7 +90,7 @@ nav .btn button {
 nav .btn button:hover {
     transform: scale(1.2);
     color: #deeae6;
-    background: rgba(5, 7, 12, 0.5);
+    background: #1ea2c7  ;
 }
 .logo img {
     height: 50px;
@@ -102,29 +102,33 @@ nav .btn button:hover {
 
 main {
     display: flex;  
-    flex-direction: column; 
-    flex-grow: 1; /*Esto asegura que main ocupe el espacio restante disponible*/    
+    flex-grow: 1;/* Esto asegura que main ocupe el espacio restante disponible    */
 }
 .card {
-    width: 100%;
     padding: 10px 20px;
     display: flex;
-    flex-direction:column;
-    backdrop-filter: blur(20px);
-    margin-top: auto; 
+    flex-direction:column; 
+    margin-top: auto;
 }
-.card p{
-    align-items: end;
+.card div{
+    width: 100%;
+    margin: 10px;
     text-align: center;
-    padding: 10px 30px;
-    font-size:2em ;
 }
 .card h1 {
     text-align: center;
-    margin: 50px 0px;
+    margin: 60px 0px;
     font-size: 2em;
-    align-items: flex-start;
+    align-items: center;
+    backdrop-filter: blur(20px);
 }
+.card p{
+    text-align: center;
+    padding: 10px 30px;
+    font-size:2em ;
+    backdrop-filter: blur(20px);
+}
+
 
 /* Footer */
 #footer footer {
@@ -209,7 +213,6 @@ footer .icon-elem:hover {
 
 #nav nav #fan-sun{
     color:#000;/* no se esta aplicando*/
-    /* stroke: #000; */
 }
 .switch::before{
     content: "";
@@ -268,86 +271,6 @@ body.active #footer footer{
     background-color: #132b41;
 }
 
-/* .switch i {
-    font-size: 1rem;
-    color: #fdc21c;
-} */
-/* 
-.menu-options li:last-child::before {
-    content: "";
-    position: absolute;
-    height: 25px;
-    width: 25px;
-    border-radius: 50%;
-    background-color: #fff;
-    border: solid thin #000;
-    left: 0;
-    right: unset;
-}
-
-.menu-options li:last-child.active::before {
-    right: 0;
-    left: unset;
-    border: solid thin #fff;
-}
-
-.menu-options li:last-child.active i:first-child {
-    color: #fff;
-}
-
-.menu-options li:last-child.active {
-    background-color: chocolate;
-    border: solid 2px #fff;
-}
-
-body.active nav {
-    background-color: #313131;
-}
-
-body.active nav ul {
-    background-color: #313131;
-}
-
-body.active nav ul li a {
-    color:#cfcfcf;
-}
-
-body.active .header__info {
-    background-color: #2c2c2c;
-}
-
-body.active h1 {
-    color: #fdc21c;
-}
-
-body.active .descripcion {
-    color: #cfcfcf;
-}
-
-body.active main section:first-child {
-    background-color: #313131;
-}
-
-body.active main section:first-child article h2 {
-    color: #fff;
-}
-
-body.active main section:first-child article p {
-    color: #bdbdbd;
-}
-
-body.active main section:nth-child(2) {
-    background-color: #2c2c2c;
-}
-
-body.active main section:nth-child(2) h2 {
-    color: #fff;
-}
-
-body.active main section:nth-child(2) > p{
-    color: #bdbdbd;
-} */
-
 /* Media Queries */
 @media screen and (max-width:600px) {
     html {
@@ -390,43 +313,4 @@ body.active main section:nth-child(2) > p{
         display: block;
     }
 }
-
-
-
-/* @media (max-width:928px) {
-    .header {
-        flex-direction: column;
-        padding: 10px;
-    }
-
-    nav {
-        display: none;
-        width: 100%;
-        text-align: center;
-    }
-
-    .menu-toggle:checked + .hamburger + .nav {
-        display: block;
-    }
-
-    .hamburger {
-        display: block;
-    }
-    
-    .menu {
-        flex-direction: column;
-        width: 100%;
-        align-items: center;
-        display: none;
-    }
-
-    .menu-toggle:checked + .hamburger + .menu {
-        display: flex;
-    }
-
-    .menu-elem {
-        margin: 10px 0;
-    }
-}
- */
 

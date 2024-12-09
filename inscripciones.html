@@ -3,21 +3,60 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <!-- <meta name="robots" content="noindex, nofollow"> -->
     <meta name="Author" content="Ana Campos, Club Estrella">
+    <meta name="keywords" content="vacaciones, club, colonia, verano, actividades, descanso,niños">
+    <meta property="og:title" content="Título de la página"><!--estos property debo completarlos-->
+    <meta property="og:description" content="Descripción de la página para redes sociales">
+    <meta property="og:image" content="URL de la imagen que deseas mostrar">
+    <meta property="og:url" content="URL de la página">
     <meta name="description" content="Club Estrella de Mar ofrece actividades deportivas para niños entre 2 a 16 años">
     <link rel="icon" type="image/png" href="img/estrella.png">
     <link rel="stylesheet" href="fontawesome/fontawesome-free-6.6.0-web/fontawesome-free-6.6.0-web/css/all.css">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/inscripciones.css">
     <title>Estrella de Mar</title>
 </head>
 <body>
     <div id="nav"></div>
-    <!-- <div id="header"></div> -->
-    
+    <main>
+        <div class="inscripciones">
+        <section class="hero">
+            <h1>Estrella de Mar</h1>
+            <h2>Colonia de Vacaciones</h2>
+        </section>
+
+        <section class="form-section">
+            <h2>Inscripción</h2>
+            <form id="payment-form">
+                <label for="nombre">Nombre del niño/a:</label>
+                <input type="text" id="nombre" name="nombre" required>
+            
+                <label for="edad">Edad:</label>
+                <input type="number" id="edad" name="edad" min="4" max="12" required>
+            
+                <div id="detalles-modulo">
+                
+                </div>
+            
+                <label for="modulo">Seleccione un módulo:</label>
+                <select id="modulo" name="modulo" required>
+                    <option value="manana">Turno Mañana (9:00 - 13:00)</option>
+                    <option value="tarde">Turno Tarde (14:00 - 17:30)</option>
+                    <option value="completo">Turno Completo (9:00 - 17:00)</option>
+                </select>
+            
+                <button type="submit" id="pay-button">Ir a Pagar</button>
+            </form>
+        </section>
+        </div>
+    </main>
     <div id="footer"></div>
     <script src="js/main.js"></script>
     <script src="js/dark.js"></script>
     <script src="js/menu.js"></script>
+    <script src="js/inscripciones.js"></script>
 
 </body>
 </html>
