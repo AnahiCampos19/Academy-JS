@@ -1,11 +1,12 @@
 document.getElementById("nav").innerHTML=`
 <nav>
   <span class="logo"> <img src="img/estrellaLogo.png" alt="logo de la empresa" class="logo-img"></span>
+  <h1>Club Estrella de Mar</h1>
   <button class="btn-menu"> <i class="fas fa-bars"></i></button>
   <ul class="menu-options">
     <li><a href="index.html">Inicio</a> </li>
     <li><a href="inscripciones.html">Inscripciones</a> </li>
-    <li><a href="pedi-tu-vianda.html">Pedi tu Vianda</a></li>
+    <li><a href="restaurante.html">Restaurante</a></li>
     <li><a href="transporte.html">Transporte</a> </li>
     <a href="login.html" class="btn"><button>Inicio de Sesion</button></a>
     <a href="#" class="switch">
